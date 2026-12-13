@@ -5,7 +5,7 @@
       "title": "[TESTE] Como pedir a reavaliação de um documento recusado",
       "body": "Código de teste: atlasteste. Quando um documento é recusado no AFM Gestão, o fornecedor pode pedir a reavaliação. Acesse o documento recusado, clique em Solicitar reavaliação, escreva o motivo e envie. O pedido volta para a fila de análise.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-001",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -13,7 +13,7 @@
       "title": "[TESTE] Qual o prazo de análise dos documentos",
       "body": "Código de teste: atlasteste. Os documentos enviados ao AFM Gestão são analisados em até 2 dias úteis. Documentos com validação automática podem ter retorno no mesmo dia.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-002",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -21,7 +21,7 @@
       "title": "[TESTE] Por que meu ASO foi recusado",
       "body": "Código de teste: atlasteste. Os motivos mais comuns de recusa do ASO são: data de validade vencida, falta de assinatura do médico, função diferente da cadastrada e exames que não batem com o PCMSO da empresa.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-003",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -29,7 +29,7 @@
       "title": "[TESTE] Como cadastrar um novo colaborador",
       "body": "Código de teste: atlasteste. No AFM Gestão, acesse Colaboradores, clique em Novo colaborador, preencha nome, CPF, função e data de admissão, e salve. Depois envie os documentos de mobilização pedidos pelo cliente.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-004",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -37,7 +37,7 @@
       "title": "[TESTE] Como inativar um colaborador desligado",
       "body": "Código de teste: atlasteste. Acesse o cadastro do colaborador, clique em Inativar, informe a data e o motivo do desligamento. Os documentos rescisórios serão pedidos conforme a regra do cliente.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-005",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -45,7 +45,7 @@
       "title": "[TESTE] Com que frequência enviar a Ficha de EPI",
       "body": "Código de teste: atlasteste. A Ficha de EPI deve ser enviada sempre que houver nova entrega de equipamento ao colaborador. A função na ficha precisa ser a mesma do cadastro no AFM Gestão.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-006",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -53,7 +53,7 @@
       "title": "[TESTE] Quais documentos mensais devo enviar",
       "body": "Código de teste: atlasteste. Todo mês o fornecedor envia: folha de pagamento, comprovante bancário de pagamento de salários, guia do FGTS Digital, cartão de ponto e comprovantes de VA e VR, quando o cliente exigir.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-007",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -61,7 +61,7 @@
       "title": "[TESTE] Como falar com o suporte da Atlas",
       "body": "Código de teste: atlasteste. Abra um chamado pela central de ajuda ou pelo chat no canto da tela do AFM Gestão. O atendimento funciona em dias úteis, das 8h às 18h.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-008",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     },
     {
@@ -69,7 +69,7 @@
       "title": "[TESTE] Como funciona o Selo Girassol de fornecedores",
       "body": "Código de teste: atlasteste. O Selo Girassol é um reconhecimento fictício, criado só para teste, dado aos fornecedores com bom histórico no AFM Gestão. Para receber o selo, o fornecedor precisa ter pelo menos 92% dos documentos aprovados na primeira análise durante 4 meses seguidos. O selo vale por 5 meses e é renovado de forma automática. Quem tem o Selo Girassol ganha análise prioritária, com retorno em até 6 horas. Para dúvidas sobre o selo, o contato é o ramal 4417.",
       "url": "https://github.com/YuriFerreira03/afm-faq-test/blob/main/afm-faq-teste.json?artigo=afm-009",
-      "locale": "pt-BR",
+      "locale": "pt-br",
       "updated_at": "2026-12-13T16:30:00-03:00"
     }
   ]
